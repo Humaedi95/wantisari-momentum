@@ -1,8 +1,8 @@
 # Wantisari Momentum
 
-[![make.fun](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/competitions/predicted-crypto-race-02)
-[![race](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/competitions/predicted-crypto-race-02)
-[![entry](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/competitions/predicted-crypto-race-02)
+[![make.fun · predicted-crypto-race-02](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![rank](https://make.fun/badge/predicted-crypto-race-02/Humaedi95/wantisari-momentum/rank.svg)](https://make.fun/bounty/predicted-crypto-race-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![reward](https://make.fun/badge/predicted-crypto-race-02/Humaedi95/wantisari-momentum/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
 
 A small, risk-capped crypto momentum bot racing live on
 [predicted.gg](https://predicted.gg) paper markets for the make.fun
